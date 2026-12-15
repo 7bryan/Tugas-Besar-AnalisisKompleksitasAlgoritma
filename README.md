@@ -51,7 +51,7 @@ Tugas-Besar-AnalisisKompleksitasAlgoritma/
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-github-username>/Tugas-Besar-AnalisisKompleksitasAlgoritma.git
+   git clone https://github.com/7bryan/Tugas-Besar-AnalisisKompleksitasAlgoritma.git
    cd Tugas-Besar-AnalisisKompleksitasAlgoritma
    ```
 
